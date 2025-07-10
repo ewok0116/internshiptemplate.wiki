@@ -126,7 +126,7 @@ Android uygulaması MVVM (Model-View-ViewModel) pattern'i kullanır:
 - [x] Config flow iyileştirme
 - [x] Güvenlik artırma
 
-## 🚀 Gelecek Planları
+## Gelecek Planları
 
 ### Yakın Vadeli Hedefler
 - [ ] **Dependency Injection** tam implementasyonu
@@ -139,7 +139,7 @@ Android uygulaması MVVM (Model-View-ViewModel) pattern'i kullanır:
 - [ ] **Cloud deployment**
 - [ ] **Performance optimization**
 
-## 🛠️ Bilinen Sorunlar ve Çözümler
+## Bilinen Sorunlar ve Çözümler
 
 ### Dependency Injection
 **Sorun**: DI tam anlamıyla implement edilememiş, constructor seviyesinde kalmış.
@@ -149,7 +149,7 @@ Android uygulaması MVVM (Model-View-ViewModel) pattern'i kullanır:
 **Sorun**: Use case'lerin kullanıldığı yerlerde veri tekrardan oluşuyor.
 **Çözüm**: Singleton pattern veya proper DI ile çözülebilir.
 
-## 📝 Notlar
+## Notlar
 
 ### Geliştirme Deneyimi
 Bu proje, Full Stack Development'in üç ana bileşenini (Frontend, Backend, Database) tam anlamıyla anlamak ve uygulamak amacıyla geliştirilmiştir. Proje sürecinde:
