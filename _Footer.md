@@ -167,5 +167,9 @@ Bu proje, Full Stack Development'in üç ana bileşenini (Frontend, Backend, Dat
 
 ---
 
+Bu projenin rapor ve wiki kısmı türkçe yazılmıştır. Kalan kısımlar ingilizcedir.
+
+---
+
 ## Geliştirici
 **Bülay Ecem Çakallı**
